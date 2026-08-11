@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign In — Stackly Beauty&Fashion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<div id="splash" class="splash" hidden>
+  <div class="splash-inner">
+    <div class="splash-mark"></div>
+    <p class="splash-word">Initializing Stackly</p>
+    <div class="splash-bar"><span></span></div>
+  </div>
+</div>
+</div>
+<div class="auth">
+  <aside class="auth-art">
+    <img src="auth.webp" alt="Model wearing pearl drop earrings">
+    <a class="auth-logo brand on-light" href="index.html" id="brandLink"><img class="brand-logo" src="logo-figma-dark.webp" alt="Stackly Beauty and Fashion"></a>
+    <div class="auth-quote">
+      <p class="eyebrow-light">The Art of Beauty</p>
+      <p class="aq">"Elegance is the only beauty that never fades."</p>
+    </div>
+  </aside>
+  <section class="auth-panel">
+    <div class="auth-card">
+      <h1>Welcome Back</h1>
+      <p class="auth-lede">Sign in to discover the latest beauty trends, exclusive fashion collections,
+         and personalized recommendations.</p>
+      <form id="signinForm" novalidate>
+        <div class="field icon-field">
+          <span class="fi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <input id="siEmail" data-rule="email" type="email" placeholder="Email Address" autocomplete="email">
+          <div class="bubble" data-err="siEmail" role="alert"></div>
+        </div>
+        <div class="field icon-field">
+          <span class="fi"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg></span>
+          <input id="siPass" data-rule="password" type="password" placeholder="Password" autocomplete="current-password">
+          <button type="button" class="eye" id="siEye" aria-label="Show password">
+            <svg viewBox="0 0 24 24"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></svg>
+          </button>
+          <div class="bubble" data-err="siPass" role="alert"></div>
+        </div>
+        <div class="role-field">
+          <span class="lbl">Sign in as</span>
+          <div class="role-opts">
+            <label class="role-opt">
+              <input type="radio" name="role" value="customer" id="siRoleCustomer" checked>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/>
+                <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><b>Customer</b><em>Shop &amp; track orders</em></span>
+            </label>
+            <label class="role-opt">
+              <input type="radio" name="role" value="admin" id="siRoleAdmin">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.2-3 7.4-7 9-4-1.6-7-4.8-7-9V6l7-3z"/>
+                <path d="M9 12l2 2 4-4"/></svg><b>Admin</b><em>Manage the store</em></span>
+            </label>
+          </div>
+        </div>
+        <div class="row-between">
+          <label class="check"><input type="checkbox" id="siRemember"><span>Remember Me</span>
+            <div class="bubble" data-err="siRemember" role="alert"></div></label>
+          <a class="link-rose" href="404.html">Forgot Password?</a>
+        </div>
+        <button type="submit" class="btn btn-dark wide pill">Sign in</button>
+      </form>
+      <div class="or"><span>OR</span></div>
+      <div class="social-row">
+        <a href="404.html" aria-label="Continue with Google">G</a>
+        <a href="404.html" aria-label="Continue with X">✕</a>
+        <a href="404.html" aria-label="Continue with Facebook">f</a>
+      </div>
+      <p class="auth-foot">Don't have an account? <a class="link-rose" href="signup.html">Create Account</a></p>
+    </div>
+  </section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

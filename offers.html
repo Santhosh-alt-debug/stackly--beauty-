@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offers — Stackly Beauty&amp;Fashion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="splash" class="splash" hidden>
+  <div class="splash-inner">
+    <div class="splash-mark"></div>
+    <p class="splash-word">Initializing Stackly</p>
+    <div class="splash-bar"><span></span></div>
+  </div>
+</div>
+</div>
+<!-- HEADER -->
+<header class="site-header">
+  <div class="head-inner">
+    <a href="index.html" class="brand" id="brandLink"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-nav>Home</a>
+      <a href="shop.html" data-nav>Shop</a>
+      <a href="beauty.html" data-nav>Beauty</a>
+      <a href="fashion.html" data-nav>Fashion</a>
+      <a href="offers.html" data-nav>Offers</a>
+      <a href="blog.html" data-nav>Blog</a>
+      <a href="about.html" data-nav>About</a>
+      <a href="contact.html" data-nav>Contact</a>
+    </nav>
+    <div class="head-icons">
+      <a href="404.html" aria-label="Search" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      </a>
+      <a href="signin.html" aria-label="Account" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+      </a>
+      <a href="404.html" aria-label="Wishlist" class="ico">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7 3C19 15.4 12 20 12 20z"/></svg>
+      </a>
+      <a href="404.html" aria-label="Cart" class="ico cart">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge">2</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="of-hero">
+    <img src="of-hero.webp" alt="Two women shopping in a luxury district">
+    <div class="of-hero-copy">
+      <div class="hero-actions">
+        <a href="404.html" class="btn btn-gold">Explore offers</a>
+        <a href="404.html" class="btn btn-ghost">Discover editorial</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="flash">
+    <div class="row-head">
+      <div><p class="eyebrow gold">Limited Time Only</p><h2 class="serif-lg">The Midnight Flash Sale</h2></div>
+      <div class="countdown"><span class="cd-label">Ends in:</span>
+        <b id="cdH">02</b>:<b id="cdM">45</b>:<b id="cdS">10</b></div>
+    </div>
+    <div class="flash-grid">
+      <a class="flash" href="404.html"><div class="thumb light"><span class="off-tag">70% off</span>
+        <button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="of-f1.webp" alt="Aurora Borealis Extrait"></div>
+        <div class="flash-meta"><div><p class="cat-label">Parfums de Luxe</p><h3>Aurora Borealis Extrait</h3></div>
+          <div class="pricing"><span class="price gold">$120</span><s>$400</s></div></div></a>
+      <a class="flash" href="404.html"><div class="thumb light"><span class="off-tag">70% off</span>
+        <button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="of-f2.webp" alt="Silk Velvet Foundation"></div>
+        <div class="flash-meta"><div><p class="cat-label">Atelier Beauty</p><h3>Silk Velvet Foundation</h3></div>
+          <div class="pricing"><span class="price gold">$45</span><s>$150</s></div></div></a>
+      <a class="flash" href="404.html"><div class="thumb light"><span class="off-tag">70% off</span>
+        <button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="of-f3.webp" alt="Nocturnal Gold Palette"></div>
+        <div class="flash-meta"><div><p class="cat-label">Atelier Beauty</p><h3>Nocturnal Gold Palette</h3></div>
+          <div class="pricing"><span class="price gold">$60</span><s>$200</s></div></div></a>
+    </div>
+  </section>
+
+  <section class="duo">
+    <a class="duo-card" href="404.html"><img src="of-cat1.webp" alt="Skincare rituals">
+      </a>
+    <a class="duo-card" href="404.html"><img src="of-cat2.webp" alt="Haute couture">
+      </a>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow gold center">Curated Selection</p>
+    <h2 class="center-title serif-lg">The Editor's Picks</h2>
+    <div class="pick-grid">
+      <a class="pick" href="404.html"><img src="of-e1.webp" alt="Noiré Absolu fragrance">
+        <h3>Noir Absolu</h3><p>A deep, mysterious blend of oud and midnight jasmine.</p>
+        <span class="ul-link gold">Shop the look</span></a>
+      <a class="pick" href="404.html"><img src="of-e2.webp" alt="Embroidered velvet flats">
+        <h3>The Velvet Step</h3><p>Hand-stitched Italian leather with a gold-leaf finish.</p>
+        <span class="ul-link gold">Shop the look</span></a>
+      <a class="pick" href="404.html"><img src="of-e3.webp" alt="Gold and diamond pendant set">
+        <h3>Aura Pendant</h3><p>18k gold set with a singular, ethically sourced diamond.</p>
+        <span class="ul-link gold">Shop the look</span></a>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="row-head">
+      <div><p class="eyebrow gold">Just Arrived</p><h2 class="serif-lg">New Arrivals</h2></div>
+      <a class="view-all" href="404.html">View all</a>
+    </div>
+    <div class="prod-grid">
+      <a class="card" href="404.html"><div class="thumb"><span class="new-tag">New</span><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="of-n1.webp" alt="The Sovereign Tote"></div>
+        <h3 class="serif-name">The Sovereign Tote</h3><span class="price">$2,450</span></a>
+      <a class="card" href="404.html"><div class="thumb"><span class="new-tag">New</span><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="of-n2.webp" alt="Chronos Gold Edition"></div>
+        <h3 class="serif-name">Chronos Gold Edition</h3><span class="price">$8,900</span></a>
+      <a class="card" href="404.html"><div class="thumb"><span class="new-tag">New</span><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="of-n3.webp" alt="Eclipse Aviators"></div>
+        <h3 class="serif-name">Eclipse Aviators</h3><span class="price">$450</span></a>
+      <a class="card" href="404.html"><div class="thumb"><span class="new-tag">New</span><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="of-n4.webp" alt="Celestial Choker"></div>
+        <h3 class="serif-name">Celestial Choker</h3><span class="price">$1,200</span></a>
+    </div>
+  </section>
+
+  <section class="studio"><img src="of-studio.webp" alt="Behind the scenes at a fashion shoot"></section>
+
+  <section class="section">
+    <h2 class="serif-lg">Seen in the Circle</h2>
+    <div class="circle-grid">
+      <a href="404.html"><img src="of-s1.webp" alt="Luxury interior"></a>
+      <a href="404.html"><img src="of-s2.webp" alt="Diamond jewellery"></a>
+      <a href="404.html"><img src="of-s3.webp" alt="Street style"></a>
+      <a href="404.html"><img src="of-s4.webp" alt="Embellished fabric"></a>
+      <a href="404.html"><img src="of-s5.webp" alt="Sunset dining"></a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <a class="foot-brand-link brand" href="index.html"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+      <p>Defining the future of luxury beauty and fashion through curated experiences and editorial excellence since 2024.</p>
+      <div class="socials">
+        <a href="404.html" aria-label="Website">◍</a>
+        <a href="404.html" aria-label="Instagram">◎</a>
+        <a href="404.html" aria-label="Email">✉</a>
+      </div>
+    </div>
+    <div class="foot-col"><h4>Company</h4>
+      <a href="404.html">Our Story</a><a href="404.html">Sustainability</a><a href="404.html">Careers</a><a href="404.html">Boutiques</a></div>
+    <div class="foot-col"><h4>Customer Support</h4>
+      <a href="404.html">Shipping &amp; Returns</a><a href="404.html">Size Guide</a><a href="404.html">Gift Cards</a><a href="404.html">Contact Us</a></div>
+    <div class="foot-col"><h4>Policies</h4>
+      <a href="404.html">Privacy Policy</a><a href="404.html">Terms of Service</a><a href="404.html">Cookie Policy</a></div>
+    <div class="foot-col"><h4>Newsletter</h4>
+      <p class="small">Get the latest trends delivered to your inbox.</p>
+      <a class="underline" href="404.html">Sign up</a></div>
+  </div>
+  <p class="copyright">© 2024 Stackly Beauty&amp;Fashion. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

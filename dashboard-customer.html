@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Dashboard — Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dash-body">
+<div id="splash" class="splash" hidden>
+  <div class="splash-inner">
+    <div class="splash-mark"></div>
+    <p class="splash-word">Initializing Stackly</p>
+    <div class="splash-bar"><span></span></div>
+  </div>
+</div>
+</div>
+<header class="dash-header">
+  <a href="index.html" class="brand" id="brandLink"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+  <div class="dash-head-right">
+    <span class="role-pill" id="rolePill">Customer</span>
+    <a href="404.html" class="ico"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 5 2 6 2 6H4s2-1 2-6z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg></a>
+    <a href="signin.html" class="btn btn-white sm">Log out</a>
+  </div>
+</header>
+<div class="dash-shell">
+  <aside class="dash-nav">
+    <a href="#" class="on">Overview</a>
+    <a href="404.html">My Orders</a>
+    <a href="404.html">Wishlist</a>
+    <a href="404.html">Beauty Profile</a>
+    <a href="404.html">Addresses</a>
+    <a href="404.html">Settings</a>
+  </aside>
+  <main class="dash-main">
+
+    <div class="dash-hero reveal">
+      <div>
+        <p class="eyebrow">Welcome back</p>
+        <h1>Hello, Santhosh</h1>
+        <p class="dash-lede">You have 2 orders on the way and 340 points waiting to be redeemed.</p>
+      </div>
+      <a class="btn btn-dark" href="404.html">Track my orders</a>
+    </div>
+
+    <div class="stat-cards">
+      <div class="s-card reveal"><span class="s-ico"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+        <strong>12</strong><span>Total orders</span></div>
+      <div class="s-card reveal"><span class="s-ico"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7 3C19 15.4 12 20 12 20z"/></svg></span>
+        <strong>8</strong><span>Wishlist items</span></div>
+      <div class="s-card reveal"><span class="s-ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.3 5.5.8-4 4 1 5.6L12 16l-5 2.7 1-5.6-4-4 5.5-.8L12 3z"/></svg></span>
+        <strong>340</strong><span>Reward points</span></div>
+      <div class="s-card reveal"><span class="s-ico"><svg viewBox="0 0 24 24"><path d="M2 7h11v9H2z"/><path d="M13 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span>
+        <strong>2</strong><span>In transit</span></div>
+    </div>
+
+    <section class="dash-panel reveal">
+      <div class="dp-head"><h2>Recent Orders</h2><a class="view-all" href="404.html">View all</a></div>
+      <div class="table">
+        <div class="tr th"><span>Order</span><span>Item</span><span>Date</span><span>Total</span><span>Status</span></div>
+        <div class="tr"><span>#SB-4821</span><span>Lumière Perfume</span><span>02 Aug 2026</span><span>$120.00</span><span class="pill-st ship">Shipped</span></div>
+        <div class="tr"><span>#SB-4790</span><span>Rose Silk Face Cream</span><span>28 Jul 2026</span><span>$85.00</span><span class="pill-st done">Delivered</span></div>
+        <div class="tr"><span>#SB-4756</span><span>Quilted Tote Bag</span><span>19 Jul 2026</span><span>$180.00</span><span class="pill-st done">Delivered</span></div>
+        <div class="tr"><span>#SB-4712</span><span>Jahmir Necklace</span><span>04 Jul 2026</span><span>$240.00</span><span class="pill-st hold">Processing</span></div>
+      </div>
+    </section>
+
+    <section class="dash-panel reveal">
+      <div class="dp-head"><h2>Saved for Later</h2><a class="view-all" href="404.html">Manage wishlist</a></div>
+      <div class="mini-grid">
+        <a class="mini-card" href="404.html"><img src="d-p1.webp" alt="Rose Silk Face Cream">
+          <h3>Rose Silk Face Cream</h3><span class="price">$85.00</span></a>
+        <a class="mini-card" href="404.html"><img src="d-p2.webp" alt="Silk Hair Serum">
+          <h3>Silk Hair Serum</h3><span class="price">$55.00</span></a>
+        <a class="mini-card" href="404.html"><img src="d-p3.webp" alt="Quilted Tote Bag">
+          <h3>Quilted Tote Bag</h3><span class="price">$180.00</span></a>
+        <a class="mini-card" href="404.html"><img src="d-p4.webp" alt="Stiletto Heels">
+          <h3>Stiletto Heels</h3><span class="price">$310.00</span></a>
+      </div>
+    </section>
+
+    <section class="dash-panel reveal">
+      <div class="dp-head"><h2>Update Your Beauty Profile</h2></div>
+      <form class="dash-form" id="profileForm" novalidate>
+        <div class="two">
+          <div class="field"><label for="pfName">Full name</label>
+            <input id="pfName" type="text" data-rule="name" placeholder="Santhosh V">
+            <div class="bubble" data-err="pfName" role="alert"></div></div>
+          <div class="field"><label for="pfPhone">Mobile number</label>
+            <input id="pfPhone" type="tel" data-rule="phone" placeholder="9876543210">
+            <div class="bubble" data-err="pfPhone" role="alert"></div></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="pfEmail">Email address</label>
+            <input id="pfEmail" type="email" data-rule="email" placeholder="you@example.com">
+            <div class="bubble" data-err="pfEmail" role="alert"></div></div>
+          <div class="field"><label for="pfSkin">Skin type</label>
+            <select id="pfSkin" data-rule="select"><option value="">Select skin type</option>
+              <option>Oily</option><option>Dry</option><option>Combination</option><option>Sensitive</option></select>
+            <div class="bubble" data-err="pfSkin" role="alert"></div></div>
+        </div>
+        <button type="submit" class="btn btn-rose">Save profile</button>
+      </form>
+    </section>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

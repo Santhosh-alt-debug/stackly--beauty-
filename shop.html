@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop — Stackly Beauty&amp;Fashion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="splash" class="splash" hidden>
+  <div class="splash-inner">
+    <div class="splash-mark"></div>
+    <p class="splash-word">Initializing Stackly</p>
+    <div class="splash-bar"><span></span></div>
+  </div>
+</div>
+</div>
+<!-- HEADER -->
+<header class="site-header">
+  <div class="head-inner">
+    <a href="index.html" class="brand" id="brandLink"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-nav>Home</a>
+      <a href="shop.html" data-nav>Shop</a>
+      <a href="beauty.html" data-nav>Beauty</a>
+      <a href="fashion.html" data-nav>Fashion</a>
+      <a href="offers.html" data-nav>Offers</a>
+      <a href="blog.html" data-nav>Blog</a>
+      <a href="about.html" data-nav>About</a>
+      <a href="contact.html" data-nav>Contact</a>
+    </nav>
+    <div class="head-icons">
+      <a href="404.html" aria-label="Search" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      </a>
+      <a href="signin.html" aria-label="Account" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+      </a>
+      <a href="404.html" aria-label="Wishlist" class="ico">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7 3C19 15.4 12 20 12 20z"/></svg>
+      </a>
+      <a href="404.html" aria-label="Cart" class="ico cart">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge">2</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="sp-hero-wrap">
+    <div class="sp-hero">
+      <img src="sp-hero.webp" alt="Woman with shopping bags">
+      </div>
+  </section>
+
+  <section class="section split">
+    <img class="sp-story" src="sp-story.webp" alt="Woman in a straw hat by the sea">
+    <div>
+      <h2 class="sp-h2">Empowering Individuality Through Conscious Beauty and Timeless Fashion.</h2>
+      <p>We believe that true elegance lies in authenticity. Our curated collections are more than just
+         products; they are a celebration of your unique essence. Crafted with care and a commitment to
+         conscious practices, each piece invites you to define your own narrative of beauty and style.</p>
+      <a class="ul-link dark" href="404.html">Discover our story</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="center-title small">The Essentials</h2>
+    <p class="center-sub">Curated categories for the modern wardrobe.</p>
+    <div class="ess-grid">
+      <a class="ess" href="404.html"><img src="sp-e1.webp" alt="Skincare essentials"></a>
+      <a class="ess" href="404.html"><img src="sp-e2.webp" alt="Makeup essentials"></a>
+      <a class="ess" href="404.html"><img src="sp-e3.webp" alt="Accessories"></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="center-title small">Curated by Stylists</h2>
+    <p class="center-sub">Expertly selected ensembles and regimens.</p>
+    <div class="cur-grid">
+      <article class="cur"><img src="sp-c1.webp" alt="The Parisian Morning Set">
+        <h3>The Parisian Morning Set</h3>
+        <p>"Effortless elegance starts here. A tailored blazer paired with a luminous complexion."
+           – Sophie, Lead Stylist</p>
+        <a class="ul-link dark" href="404.html">Shop the look</a></article>
+      <article class="cur"><img src="sp-c2.webp" alt="Midnight Glamour">
+        <h3>Midnight Glamour</h3>
+        <p>"For nights that demand a statement. Dramatic eyes and structured silhouettes."
+           – Elena, Beauty Editor</p>
+        <a class="ul-link dark" href="404.html">Shop the look</a></article>
+      <article class="cur"><img src="sp-c3.webp" alt="Sunday Reset">
+        <h3>Sunday Reset</h3>
+        <p>"Prioritize recovery with deeply hydrating masks and the softest cashmere knits."
+           – Julian, Wellness Curator</p>
+        <a class="ul-link dark" href="404.html">Shop the look</a></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <a class="wide-banner ritual-banner" href="404.html">
+      <img src="sp-ritual.webp" alt="Rituals of self care">
+    </a>
+  </section>
+
+  <section class="section">
+    <div class="row-head bordered">
+      <h2>Trending Now</h2>
+      <a class="view-all" href="404.html">View all</a>
+    </div>
+    <div class="prod-grid">
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button>
+        <img src="sp-t1.webp" alt="Artisanal Eau de Parfum"></div>
+        <p class="cat-label">Fragrance</p><h3>Artisanal Eau de Parfum</h3><span class="price">$145</span></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button>
+        <img src="sp-t2.webp" alt="Sustainable Silk Wrap Dress"></div>
+        <p class="cat-label">Apparel</p><h3>Sustainable Silk Wrap Dress</h3><span class="price">$280</span></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button>
+        <img src="sp-t3.webp" alt="18k Gold Essential Hoops"></div>
+        <p class="cat-label">Jewelry</p><h3>18k Gold Essential Hoops</h3><span class="price">$195</span></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button>
+        <img src="sp-t4.webp" alt="Restorative Night Cream"></div>
+        <p class="cat-label">Skincare</p><h3>Restorative Night Cream</h3><span class="price">$85</span></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="center-title small">The Style Journal</h2>
+    <p class="center-sub">Insights into the world of curated beauty and timeless fashion.</p>
+    <div class="blog-grid">
+      <a class="post" href="404.html"><img src="sp-j1.webp" alt="The Art of Minimalist Dressing">
+        <p class="kicker">Fashion</p><h3>The Art of Minimalist Dressing</h3>
+        <p class="date">March 15, 2024</p><span class="ul-link dark">Read more</span></a>
+      <a class="post" href="404.html"><img src="sp-j2.webp" alt="Golden Hour Glow">
+        <p class="kicker">Beauty</p><h3>Golden Hour Glow: A Skincare Guide</h3>
+        <p class="date">March 12, 2024</p><span class="ul-link dark">Read more</span></a>
+      <a class="post" href="404.html"><img src="sp-j3.webp" alt="Seasonal Staples">
+        <p class="kicker">Collections</p><h3>Seasonal Staples: The Spring Edit</h3>
+        <p class="date">March 08, 2024</p><span class="ul-link dark">Read more</span></a>
+    </div>
+  </section>
+
+  <section class="look-wrap">
+    <div class="look">
+      <img src="sp-look.webp" alt="Model in a cream trench coat">
+      <div class="sl-copy">
+        <h2>Shop the Look</h2>
+        <p class="center-sub left">Recreate this effortless elegance with these key pieces.</p>
+        <a class="look-row" href="404.html"><span><strong>Sustainable Silk Wrap Dress</strong><em>Apparel</em></span><b>$280</b></a>
+        <a class="look-row" href="404.html"><span><strong>Signature Leather Tote</strong><em>Accessories</em></span><b>$450</b></a>
+        <a class="look-row" href="404.html"><span><strong>18k Gold Essential Hoops</strong><em>Jewelry</em></span><b>$195</b></a>
+        <a class="btn btn-dark" href="404.html">Add all to bag — $925</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="center-title small">As Seen on You</h2>
+    <p class="center-sub">Tag @StacklyBeauty to be featured in our community gallery.</p>
+    <div class="seen-grid">
+      <a href="404.html"><img src="sp-s1.webp" alt="Community photo"></a>
+      <a href="404.html"><img src="sp-s2.webp" alt="Community photo"></a>
+      <a href="404.html"><img src="sp-s3.webp" alt="Community photo"></a>
+      <a href="404.html"><img src="sp-s4.webp" alt="Community photo"></a>
+    </div>
+  </section>
+
+  <section class="commit">
+    <div>
+      <h2>Our Commitment to Tomorrow</h2>
+      <p>We are dedicated to sustainable luxury. From ethically sourced ingredients to 100% recyclable
+         packaging, every choice is made with the future in mind.</p>
+    </div>
+    <a class="btn btn-ghost" href="404.html">Learn more</a>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <a class="foot-brand-link brand" href="index.html"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+      <p>Defining the future of luxury beauty and fashion through curated experiences and editorial excellence since 2024.</p>
+      <div class="socials">
+        <a href="404.html" aria-label="Website">◍</a>
+        <a href="404.html" aria-label="Instagram">◎</a>
+        <a href="404.html" aria-label="Email">✉</a>
+      </div>
+    </div>
+    <div class="foot-col"><h4>Company</h4>
+      <a href="404.html">Our Story</a><a href="404.html">Sustainability</a><a href="404.html">Careers</a><a href="404.html">Boutiques</a></div>
+    <div class="foot-col"><h4>Customer Support</h4>
+      <a href="404.html">Shipping &amp; Returns</a><a href="404.html">Size Guide</a><a href="404.html">Gift Cards</a><a href="404.html">Contact Us</a></div>
+    <div class="foot-col"><h4>Policies</h4>
+      <a href="404.html">Privacy Policy</a><a href="404.html">Terms of Service</a><a href="404.html">Cookie Policy</a></div>
+    <div class="foot-col"><h4>Newsletter</h4>
+      <p class="small">Get the latest trends delivered to your inbox.</p>
+      <a class="underline" href="404.html">Sign up</a></div>
+  </div>
+  <p class="copyright">© 2024 Stackly Beauty&amp;Fashion. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
