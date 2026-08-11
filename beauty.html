@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beauty — Stackly Beauty&amp;Fashion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="splash" class="splash" hidden>
+  <div class="splash-inner">
+    <div class="splash-mark"></div>
+    <p class="splash-word">Initializing Stackly</p>
+    <div class="splash-bar"><span></span></div>
+  </div>
+</div>
+</div>
+<!-- HEADER -->
+<header class="site-header">
+  <div class="head-inner">
+    <a href="index.html" class="brand" id="brandLink"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-nav>Home</a>
+      <a href="shop.html" data-nav>Shop</a>
+      <a href="beauty.html" data-nav>Beauty</a>
+      <a href="fashion.html" data-nav>Fashion</a>
+      <a href="offers.html" data-nav>Offers</a>
+      <a href="blog.html" data-nav>Blog</a>
+      <a href="about.html" data-nav>About</a>
+      <a href="contact.html" data-nav>Contact</a>
+    </nav>
+    <div class="head-icons">
+      <a href="404.html" aria-label="Search" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      </a>
+      <a href="signin.html" aria-label="Account" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+      </a>
+      <a href="404.html" aria-label="Wishlist" class="ico">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7 3C19 15.4 12 20 12 20z"/></svg>
+      </a>
+      <a href="404.html" aria-label="Cart" class="ico cart">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge">2</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="be-hero">
+    <div>
+      <p class="eyebrow">Beauty</p>
+      <h1>Discover Your<br>Natural Beauty</h1>
+      <p class="be-lede">Experience the confluence of high-fashion aesthetics and clean skincare.
+         Curated collections for the modern individual who values authentic radiance.</p>
+      <div class="hero-actions">
+        <a href="404.html" class="btn btn-rose">Shop beauty</a>
+        <a href="404.html" class="btn btn-line-rose">Explore fashion</a>
+      </div>
+    </div>
+    <div class="be-hero-art">
+      <img src="be-hero.webp" alt="Luxe Glow skincare range">
+      <div class="sale-chip"><span>Seasonal Sale</span><strong>Up to 40% off</strong><em>Limited time exclusive offer</em></div>
+    </div>
+  </section>
+
+  <section class="be-cats">
+    <div class="row-head"><h2>Shop By Category</h2><a class="view-all" href="404.html">View all</a></div>
+    <div class="circle-row">
+      <a href="404.html"><span class="circle"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 0 16c1.2 0 1.6-1 1-1.8-.7-.9-.2-2.2 1-2.2h1.6A4.4 4.4 0 0 0 20 11.6C20 7.4 16.4 4 12 4z"/><circle cx="8.5" cy="10" r="1"/><circle cx="12" cy="8" r="1"/><circle cx="15.5" cy="10" r="1"/></svg></span>Makeup</a>
+      <a href="404.html"><span class="circle"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8.5 13.5c1.4 1.6 5.6 1.6 7-1.5"/></svg></span>Skincare</a>
+      <a href="404.html"><span class="circle"><svg viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="6" rx="1.5"/><path d="M8 9v6M12 9v6M16 9v6"/></svg></span>Haircare</a>
+      <a href="404.html"><span class="circle"><svg viewBox="0 0 24 24"><path d="M9 4h6l-1 4h-4L9 4z"/><rect x="7" y="8" width="10" height="12" rx="2"/></svg></span>Fragrance</a>
+      <a href="404.html"><span class="circle"><svg viewBox="0 0 24 24"><path d="M6 12c0-4 3-7 6-7s6 3 6 7-3 8-6 8-6-4-6-8z"/><path d="M12 9v7"/></svg></span>Body Care</a>
+      <a href="404.html"><span class="circle"><svg viewBox="0 0 24 24"><path d="M8 11V6a1.5 1.5 0 0 1 3 0v5"/><path d="M11 11V5a1.5 1.5 0 0 1 3 0v6"/><path d="M14 11V7a1.5 1.5 0 0 1 3 0v6a6 6 0 0 1-12 0v-2"/></svg></span>Nails</a>
+      <a href="404.html"><span class="circle"><svg viewBox="0 0 24 24"><path d="M16 4l4 4-9 9-4 1 1-4 8-10z"/></svg></span>Tools</a>
+    </div>
+  </section>
+
+  <section class="be-promos">
+    <a href="404.html"><img src="be-promo1.webp" alt="Summer sale, up to 50% off"></a>
+    <a href="404.html"><img src="be-promo2.webp" alt="Luxury fusion collection"></a>
+  </section>
+
+  <section class="section" id="bestsellers">
+    <h2 class="center-title small">Best Sellers</h2>
+    <p class="center-sub">The essentials everyone is loving right now.</p>
+    <div class="prod-grid">
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="be-p1.webp" alt="Essential Radiance Glow Serum"></div>
+        <p class="cat-label">Skincare</p><h3>Essential Radiance Glow Serum</h3>
+        <div class="rate"><span class="stars">★★★★★</span><span class="count">(428)</span></div>
+        <span class="price">$40.00</span></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="be-p2.webp" alt="Vitamin C Brightening Serum"></div>
+        <p class="cat-label">Skincare</p><h3>Vitamin C Brightening Serum</h3>
+        <div class="rate"><span class="stars">★★★★★</span><span class="count">(428)</span></div>
+        <span class="price">$38.00</span></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="be-p3.webp" alt="Hydrating Face Moisturizer"></div>
+        <p class="cat-label">Skincare</p><h3>Hydrating Face Moisturizer</h3>
+        <div class="rate"><span class="stars">★★★★★</span><span class="count">(428)</span></div>
+        <span class="price">$30.00</span></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="be-p4.webp" alt="Gentle Foaming Face Cleanser"></div>
+        <p class="cat-label">Skincare</p><h3>Gentle Foaming Face Cleanser</h3>
+        <div class="rate"><span class="stars">★★★★★</span><span class="count">(428)</span></div>
+        <span class="price">$25.00</span></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="be-p5.webp" alt="Blush &amp; Highlighter Duo"></div>
+        <p class="cat-label">Brand Name</p><h3>Blush &amp; Highlighter Duo</h3>
+        <div class="rate"><span class="stars">★★★★★</span><span class="count">(428)</span></div>
+        <span class="price">$20.00</span></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="be-p6.webp" alt="Nourishing Hair Serum"></div>
+        <p class="cat-label">Brand Name</p><h3>Nourishing Hair Serum</h3>
+        <div class="rate"><span class="stars">★★★★★</span><span class="count">(428)</span></div>
+        <span class="price">$40.00</span></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="be-p7.webp" alt="Floral Luxury Perfume"></div>
+        <p class="cat-label">Brand Name</p><h3>Floral Luxury Perfume</h3>
+        <div class="rate"><span class="stars">★★★★★</span><span class="count">(428)</span></div>
+        <span class="price">$38.00</span></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="be-p8.webp" alt="Shea Butter Body Lotion"></div>
+        <p class="cat-label">Brand Name</p><h3>Shea Butter Body Lotion</h3>
+        <div class="rate"><span class="stars">★★★★★</span><span class="count">(428)</span></div>
+        <span class="price">$44.00</span></a>
+    </div>
+  </section>
+
+  <section class="section panel ritual">
+    <img src="be-ritual.webp" alt="Model applying a glow serum">
+    <div>
+      <h2>The 5-Step Morning Skincare Ritual</h2>
+      <ol class="steps">
+        <li><span>01</span><div><h3>Cleansing Wash</h3><p>Purify your skin without stripping natural oils.</p></div></li>
+        <li><span>02</span><div><h3>Hydrating Toner</h3><p>Balance pH levels and prepare for absorption.</p></div></li>
+        <li><span>03</span><div><h3>Active Serum</h3><p>Target specific concerns with concentrated nutrients.</p></div></li>
+      </ol>
+      <a href="404.html" class="btn btn-rose">Shop the routine</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <a class="wide-banner" href="404.html">
+      <img src="be-editorial.webp" alt="Luxury handbag and heels editorial">
+    </a>
+  </section>
+
+  <section class="trust">
+    <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M2 7h11v9H2z"/><path d="M13 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+      <h4>Free Shipping</h4><p>On all orders over $99</p></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.3l2.4 2.4 4.6-5"/></svg>
+      <h4>Genuine Products</h4><p>100% authentic brands</p></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 20V11"/><path d="M12 11c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 13c0-3-2.4-4.6-5.6-4.6C6.4 11.4 8.8 13 12 13z"/></svg>
+      <h4>Clean Beauty</h4><p>Selected eco-friendly range</p></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 13h3v5H5.5A1.5 1.5 0 0 1 4 16.5V13z"/><path d="M20 13h-3v5h1.5A1.5 1.5 0 0 0 20 16.5V13z"/></svg>
+      <h4>Expert Help</h4><p>24/7 dedicated support</p></div>
+  </section>
+
+  <section class="section">
+    <a class="wide-banner video" href="404.html">
+      <img src="be-video.webp" alt="Makeup artist at work">
+      <span class="play" aria-hidden="true">▶</span>
+
+    </a>
+  </section>
+
+  <section class="news-wrap">
+    <div class="be-news">
+      <div class="be-news-copy">
+        <h2>Stay Beautiful</h2>
+        <p>Join our exclusive circle for early access to product launches, seasonal trends, and
+           curated beauty rituals.</p>
+        <form class="line-form" id="newsForm" novalidate>
+          <div class="field">
+            <input type="email" id="email" data-rule="email" placeholder="Your email address" autocomplete="email">
+            <div class="bubble" id="emailErr" role="alert"></div>
+          </div>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+      <img src="be-news.webp" alt="Gold glitter eye makeup">
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <a class="foot-brand-link brand" href="index.html"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+      <p>Defining the future of luxury beauty and fashion through curated experiences and editorial excellence since 2024.</p>
+      <div class="socials">
+        <a href="404.html" aria-label="Website">◍</a>
+        <a href="404.html" aria-label="Instagram">◎</a>
+        <a href="404.html" aria-label="Email">✉</a>
+      </div>
+    </div>
+    <div class="foot-col"><h4>Company</h4>
+      <a href="404.html">Our Story</a><a href="404.html">Sustainability</a><a href="404.html">Careers</a><a href="404.html">Boutiques</a></div>
+    <div class="foot-col"><h4>Customer Support</h4>
+      <a href="404.html">Shipping &amp; Returns</a><a href="404.html">Size Guide</a><a href="404.html">Gift Cards</a><a href="404.html">Contact Us</a></div>
+    <div class="foot-col"><h4>Policies</h4>
+      <a href="404.html">Privacy Policy</a><a href="404.html">Terms of Service</a><a href="404.html">Cookie Policy</a></div>
+    <div class="foot-col"><h4>Newsletter</h4>
+      <p class="small">Get the latest trends delivered to your inbox.</p>
+      <a class="underline" href="404.html">Sign up</a></div>
+  </div>
+  <p class="copyright">© 2024 Stackly Beauty&amp;Fashion. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

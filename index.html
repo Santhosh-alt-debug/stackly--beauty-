@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stackly Beauty&Fashion — Enhance Your Beauty. Embrace Your Style.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="splash" class="splash" hidden>
+  <div class="splash-inner">
+    <div class="splash-mark"></div>
+    <p class="splash-word">Initializing Stackly</p>
+    <div class="splash-bar"><span></span></div>
+  </div>
+</div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="head-inner">
+    <a href="index.html" class="brand" id="brandLink"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-nav>Home</a>
+      <a href="shop.html" data-nav>Shop</a>
+      <a href="beauty.html" data-nav>Beauty</a>
+      <a href="fashion.html" data-nav>Fashion</a>
+      <a href="offers.html" data-nav>Offers</a>
+      <a href="blog.html" data-nav>Blog</a>
+      <a href="about.html" data-nav>About</a>
+      <a href="contact.html" data-nav>Contact</a>
+    </nav>
+    <div class="head-icons">
+      <a href="404.html" aria-label="Search" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      </a>
+      <a href="signin.html" aria-label="Account" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+      </a>
+      <a href="404.html" aria-label="Wishlist" class="ico">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7 3C19 15.4 12 20 12 20z"/></svg>
+      </a>
+      <a href="404.html" aria-label="Cart" class="ico cart">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge">2</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1>Enhance Your<br><em>Beauty.</em><br>Embrace Your<br><em>Style.</em></h1>
+        <p>Discover the curated intersection of premium skincare and high-end editorial
+           fashion. Designed for the modern aesthetic.</p>
+        <div class="hero-actions">
+          <a href="404.html" class="btn btn-dark">Shop beauty</a>
+          <a href="404.html" class="btn btn-line">Explore fashion</a>
+        </div>
+      </div>
+      <div class="hero-art"><img src="hero.webp" alt="Model with gold earrings surrounded by makeup products"></div>
+    </div>
+  </section>
+
+  <!-- SHOP BY CATEGORY -->
+  <section class="section">
+    <h2 class="center-title">Shop by <span class="rule">Category</span></h2>
+    <div class="cat-grid">
+      <a class="cat pink" href="404.html">
+        <svg viewBox="0 0 24 24"><path d="M9 4l1.2 3.3L13.5 8.5 10.2 9.7 9 13 7.8 9.7 4.5 8.5l3.3-1.2L9 4z"/><path d="M16.5 12l.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7.7-1.9z"/></svg>
+        <span>Makeup</span></a>
+      <a class="cat cream" href="404.html">
+        <svg viewBox="0 0 24 24"><path d="M12 20V11"/><path d="M12 11c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 13c0-3-2.4-4.6-5.6-4.6C6.4 11.4 8.8 13 12 13z"/></svg>
+        <span>Skincare</span></a>
+      <a class="cat grey" href="404.html">
+        <svg viewBox="0 0 24 24"><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M8.3 15.7 18 5"/><path d="M15.7 15.7 6 5"/></svg>
+        <span>Haircare</span></a>
+      <a class="cat pink" href="404.html">
+        <svg viewBox="0 0 24 24"><path d="M4 8h11a2.5 2.5 0 1 0-2.5-2.5"/><path d="M4 12h13a2.5 2.5 0 1 1-2.5 2.5"/><path d="M4 16h8"/></svg>
+        <span>Fragrance</span></a>
+      <a class="cat grey" href="404.html">
+        <svg viewBox="0 0 24 24"><path d="M12 8V7a2 2 0 1 1 2-2"/><path d="M12 8 4 15.5c-.8.7-.3 2 .8 2h14.4c1.1 0 1.6-1.3.8-2L12 8z"/></svg>
+        <span>Fashion</span></a>
+      <a class="cat cream" href="404.html">
+        <svg viewBox="0 0 24 24"><path d="M4 8h16l-1.6 10H5.6L4 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span>Bags</span></a>
+      <a class="cat pink" href="404.html">
+        <svg viewBox="0 0 24 24"><path d="M3 15.5c3.5 0 5.5-1 7.5-3l2 2.2 4 1.3c1.4.5 2.5 1 2.5 2H3v-2.5z"/><path d="M6 12.5 9 15"/></svg>
+        <span>Footwear</span></a>
+      <a class="cat grey" href="404.html">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 7.5V4"/><path d="M10 4h4"/><path d="M12 16.5V20"/></svg>
+        <span>Accessories</span></a>
+    </div>
+  </section>
+
+  <!-- PROMOS -->
+  <section class="promos">
+    <a class="promo" href="404.html"><img src="promo-1.webp" alt="Summer Beauty Sale, up to 40% off"></a>
+    <a class="promo" href="404.html"><img src="promo-2.webp" alt="New Fashion Collection lookbook"></a>
+    <a class="promo" href="404.html"><img src="promo-3.webp" alt="Combo offers, curated sets"></a>
+  </section>
+
+  <!-- BEST SELLERS: BEAUTY -->
+  <section class="section">
+    <div class="row-head">
+      <div>
+        <h2>Best Sellers</h2>
+        <p class="sub">The essentials everyone is loving right now.</p>
+      </div>
+      <a class="view-all" href="404.html">View all products</a>
+    </div>
+    <div class="prod-grid">
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="b-perfume.webp" alt="Lumière Perfume"></div>
+        <p class="cat-label">Fragrance</p><h3>Lumière Perfume</h3><div class="meta"><span class="price">$120.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="b-lipstick.webp" alt="Velvet Matte Lipstick"></div>
+        <p class="cat-label">Makeup</p><h3>Velvet Matte Lipstick</h3><div class="meta"><span class="price">$32.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="b-cream.webp" alt="Rose Silk Face Cream"></div>
+        <p class="cat-label">Skincare</p><h3>Rose Silk Face Cream</h3><div class="meta"><span class="price">$85.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="b-clutch.webp" alt="Midnight Clutch"></div>
+        <p class="cat-label">Fashion</p><h3>Midnight Clutch</h3><div class="meta"><span class="price">$240.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="j-5.webp" alt="Afarin Earrings"></div>
+        <p class="cat-label">Women’s</p><h3>Afarin Earrings</h3><div class="meta"><span class="price">$145.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="b-serum.webp" alt="Silk Hair Serum"></div>
+        <p class="cat-label">Haircare</p><h3>Silk Hair Serum</h3><div class="meta"><span class="price">$55.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="b-heels.webp" alt="Stiletto Heels"></div>
+        <p class="cat-label">Footwear</p><h3>Stiletto Heels</h3><div class="meta"><span class="price">$310.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><button class="wish" type="button" aria-label="Add to wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.4S4.4 15.5 4.4 10.2A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.6 3.1c0 5.3-7.6 10.2-7.6 10.2z"/></svg></button><img src="b-tote.webp" alt="Quilted Tote Bag"></div>
+        <p class="cat-label">Bags</p><h3>Quilted Tote Bag</h3><div class="meta"><span class="price">$180.00</span><span class="stars">★★★★★</span></div></a>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK BANNER -->
+  <section class="lookbook">
+    <img src="lookbook.webp" alt="Four models walking in editorial fashion looks">
+    <div class="look-copy">
+    </div>
+  </section>
+
+  <!-- BEST SELLERS: FASHION -->
+  <section class="section">
+    <div class="row-head">
+      <div>
+        <h2>Best Sellers</h2>
+        <p class="sub">The essentials everyone is loving right now.</p>
+      </div>
+      <a class="view-all" href="404.html">View all products</a>
+    </div>
+    <div class="prod-grid">
+      <a class="card" href="404.html"><div class="thumb"><img src="f-1.webp" alt="Aryam Woven Benarasi Kurta"></div>
+        <p class="cat-label">Men's</p><h3>Aryam Woven Benarasi Kurta</h3><div class="meta"><span class="price">$90.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="f-2.webp" alt="Almog Kurta – Mustard"></div>
+        <p class="cat-label">Men's</p><h3>Almog Kurta – Mustard</h3><div class="meta"><span class="price">$32.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="f-3.webp" alt="Taraksh Embroidered Kurta – Ivory"></div>
+        <p class="cat-label">Men's</p><h3>Taraksh Embroidered Kurta – Ivory</h3><div class="meta"><span class="price">$85.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="f-4.webp" alt="Pratham Embroidered Silk"></div>
+        <p class="cat-label">Men's</p><h3>Pratham Embroidered Silk</h3><div class="meta"><span class="price">$240.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="f-5.webp" alt="Rainfern Embroidered Silk Mini"></div>
+        <p class="cat-label">Women's</p><h3>Rainfern Embroidered Silk Mini</h3><div class="meta"><span class="price">$45.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="f-6.webp" alt="Thalora Embroidered Mini"></div>
+        <p class="cat-label">Women's</p><h3>Thalora Embroidered Mini</h3><div class="meta"><span class="price">$55.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="f-7.webp" alt="Divolka Handwoven Benarasi Dress"></div>
+        <p class="cat-label">Women's</p><h3>Divolka Handwoven Benarasi Dress</h3><div class="meta"><span class="price">$310.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="f-8.webp" alt="Pichhwai Silk Lehenga Set"></div>
+        <p class="cat-label">Women's</p><h3>Pichhwai Silk Lehenga Set</h3><div class="meta"><span class="price">$180.00</span><span class="stars">★★★★★</span></div></a>
+    </div>
+  </section>
+
+  <!-- BEST SELLERS: JEWELLERY -->
+  <section class="section">
+    <div class="row-head">
+      <div>
+        <h2>Best Sellers</h2>
+        <p class="sub">The essentials everyone is loving right now.</p>
+      </div>
+      <a class="view-all" href="404.html">View all products</a>
+    </div>
+    <div class="prod-grid">
+      <a class="card" href="404.html"><div class="thumb"><img src="j-1.webp" alt="Shanti Maangtikka"></div>
+        <p class="cat-label">Women’s</p><h3>Shanti Maangtikka</h3>
+        <div class="meta"><span class="price">$120.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="j-2.webp" alt="Haizea Earrings"></div>
+        <p class="cat-label">Women’s</p><h3>Haizea Earrings</h3>
+        <div class="meta"><span class="price">$320.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="j-3.webp" alt="Farva Choker"></div>
+        <p class="cat-label">Women’s</p><h3>Farva Choker</h3>
+        <div class="meta"><span class="price">$850.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="j-4.webp" alt="Jahmir Necklace"></div>
+        <p class="cat-label">Women’s</p><h3>Jahmir Necklace</h3>
+        <div class="meta"><span class="price">$240.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="j-5.webp" alt="Afarin Earrings"></div>
+        <p class="cat-label">Women’s</p><h3>Afarin Earrings</h3>
+        <div class="meta"><span class="price">$145.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="j-6.webp" alt="Lonan Necklace"></div>
+        <p class="cat-label">Women’s</p><h3>Lonan Necklace</h3>
+        <div class="meta"><span class="price">$255.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="j-7.webp" alt="Simin Earrings"></div>
+        <p class="cat-label">Women’s</p><h3>Simin Earrings</h3>
+        <div class="meta"><span class="price">$310.00</span><span class="stars">★★★★★</span></div></a>
+      <a class="card" href="404.html"><div class="thumb"><img src="j-8.webp" alt="Haizea Earrings"></div>
+        <p class="cat-label">Women’s</p><h3>Haizea Earrings</h3>
+        <div class="meta"><span class="price">$180.00</span><span class="stars">★★★★★</span></div></a>
+    </div>
+  </section>
+
+  <!-- TRUST BADGES -->
+  <section class="trust">
+    <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M2 7h11v9H2z"/><path d="M13 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+      <h4>Free Shipping</h4><p>On all orders over $100</p></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 1 2.5 5.8"/><path d="M4 7v5h5"/></svg>
+      <h4>Easy Returns</h4><p>30-day hassle-free returns</p></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.3l2.4 2.4 4.6-5"/></svg>
+      <h4>100% Authentic</h4><p>Direct from brands</p></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M5 11h14v9H5z"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>
+      <h4>Secure Payment</h4><p>Protected transactions</p></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 13h3v5H5.5A1.5 1.5 0 0 1 4 16.5V13z"/><path d="M20 13h-3v5h1.5A1.5 1.5 0 0 0 20 16.5V13z"/></svg>
+      <h4>24/7 Support</h4><p>Dedicated expert team</p></div>
+  </section>
+
+
+  <!-- THE STACKLY EXPERIENCE -->
+  <section class="section">
+    <h2 class="center-title small">The Stackly Experience</h2>
+    <div class="exp-grid">
+      <blockquote class="exp"><span class="stars">★★★★★</span>
+        <p>"The quality of the curation at Stackly is unmatched. Every product I've ordered feels like a
+           luxury gift. Truly the best in the industry."</p>
+        <footer><span class="avatar">ER</span><span><strong>Elena Rodriguez</strong><em>Verified Customer</em></span></footer></blockquote>
+      <blockquote class="exp"><span class="stars">★★★★★</span>
+        <p>"Finally a destination that understands both beauty and fashion. The new collection is
+           breathtaking, and the shipping was incredibly fast."</p>
+        <footer><span class="avatar">MC</span><span><strong>Marcus Chen</strong><em>Verified Customer</em></span></footer></blockquote>
+      <blockquote class="exp"><span class="stars">★★★★★</span>
+        <p>"Stackly has become my go-to for everything. Their customer service is exceptional and the
+           editorial blog is a constant source of inspiration."</p>
+        <footer><span class="avatar">SW</span><span><strong>Sienna West</strong><em>Verified Customer</em></span></footer></blockquote>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="section">
+    <div class="row-head">
+      <div><h2>The Editorial Edit</h2><p class="sub">Stories, tips and edits from our editors.</p></div>
+      <a class="view-all" href="404.html">Read all articles</a>
+    </div>
+    <div class="blog-grid">
+      <a class="post" href="404.html"><img src="blog-1.webp" alt="Morning skincare essentials on a wooden tray">
+        <p class="kicker">Skin Tips</p><h3>Mastering the 7-Step Morning Glow Routine</h3></a>
+      <a class="post" href="404.html"><img src="blog-2.webp" alt="Street style in Paris">
+        <p class="kicker">Trends</p><h3>Autumn/Winter 2024: The Return of Structured Luxury</h3></a>
+      <a class="post" href="404.html"><img src="blog-3.webp" alt="Makeup artist applying eyeshadow">
+        <p class="kicker">Tutorials</p><h3>The Perfect Editorial Red Lip: Step-by-Step</h3></a>
+    </div>
+  </section>
+
+  <!-- FEATURED BRANDS -->
+  <section class="brands">
+    <ul><li>DIOR</li><li>CHANEL</li><li>MAC</li><li>ZARA</li><li>PRADA</li><li>ESTÉE LAUDER</li></ul>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="news-wrap" id="news">
+    <div class="news">
+      <div class="news-copy">
+        <h2>Stay Beautiful.<br>Stay Connected.</h2>
+        <p>Subscribe for early access to new collections, editorial styling tips, and exclusive boutique offers.</p>
+        <form class="news-form" id="newsForm" novalidate>
+          <div class="field">
+            <input type="email" id="email" data-rule="email" name="email" placeholder="Your email address" autocomplete="email">
+            <div class="bubble" id="emailErr" role="alert"></div>
+          </div>
+          <button type="submit" class="btn btn-dark wide">Subscribe now</button>
+        </form>
+        <p class="fine">By subscribing you agree to our privacy policy.</p>
+      </div>
+      <div class="news-img"><img src="newsletter.webp" alt="Model in a cream trench coat holding white tulips"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <a class="foot-brand-link brand" href="index.html"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+      <p>Defining the future of luxury beauty and fashion through curated experiences and editorial excellence since 2024.</p>
+      <div class="socials">
+        <a href="404.html" aria-label="Website">◍</a>
+        <a href="404.html" aria-label="Instagram">◎</a>
+        <a href="404.html" aria-label="Email">✉</a>
+      </div>
+    </div>
+    <div class="foot-col"><h4>Company</h4>
+      <a href="404.html">Our Story</a><a href="404.html">Sustainability</a><a href="404.html">Careers</a><a href="404.html">Boutiques</a></div>
+    <div class="foot-col"><h4>Customer Support</h4>
+      <a href="404.html">Shipping &amp; Returns</a><a href="404.html">Size Guide</a><a href="404.html">Gift Cards</a><a href="404.html">Contact Us</a></div>
+    <div class="foot-col"><h4>Policies</h4>
+      <a href="404.html">Privacy Policy</a><a href="404.html">Terms of Service</a><a href="404.html">Cookie Policy</a></div>
+    <div class="foot-col"><h4>Newsletter</h4>
+      <p class="small">Get the latest trends delivered to your inbox.</p>
+      <a class="underline" href="404.html">Sign up</a></div>
+  </div>
+  <p class="copyright">© 2024 Stackly Beauty&amp;Fashion. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

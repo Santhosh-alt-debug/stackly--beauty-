@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Stackly Beauty&Fashion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="splash" class="splash" hidden>
+  <div class="splash-inner">
+    <div class="splash-mark"></div>
+    <p class="splash-word">Initializing Stackly</p>
+    <div class="splash-bar"><span></span></div>
+  </div>
+</div>
+</div>
+<!-- HEADER -->
+<header class="site-header">
+  <div class="head-inner">
+    <a href="index.html" class="brand" id="brandLink"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-nav>Home</a>
+      <a href="shop.html" data-nav>Shop</a>
+      <a href="beauty.html" data-nav>Beauty</a>
+      <a href="fashion.html" data-nav>Fashion</a>
+      <a href="offers.html" data-nav>Offers</a>
+      <a href="blog.html" data-nav>Blog</a>
+      <a href="about.html" data-nav>About</a>
+      <a href="contact.html" data-nav>Contact</a>
+    </nav>
+    <div class="head-icons">
+      <a href="404.html" aria-label="Search" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      </a>
+      <a href="signin.html" aria-label="Account" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+      </a>
+      <a href="404.html" aria-label="Wishlist" class="ico">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7 3C19 15.4 12 20 12 20z"/></svg>
+      </a>
+      <a href="404.html" aria-label="Cart" class="ico cart">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge">2</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="ct-hero">
+    <div class="ct-hero-copy">
+      <span class="pill">Concierge Service</span>
+      <h1>Let's Get in <em>Touch</em></h1>
+      <p>Our dedicated team of beauty and skincare experts is here to assist you with personalized
+         recommendations and support for your journey to radiance.</p>
+      <div class="hero-actions">
+        <a href="404.html" class="btn btn-dark">Contact us</a>
+        <a href="404.html" class="btn btn-line">Shop now</a>
+      </div>
+    </div>
+    <div class="ct-hero-img"><img src="ct-hero.webp" alt="Model holding a jar of face cream"></div>
+  </section>
+
+  <section class="panel-band">
+    <div class="info-grid">
+      <div class="info"><span class="i-ico"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <h3>Store Location</h3><p>Place Vendôme, 75001<br>Paris, France</p><a class="mini" href="404.html">View map →</a></div>
+      <div class="info"><span class="i-ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+        <h3>Email Support</h3><p>concierge@stacklybeauty.com<br>Response within 24 hours</p><a class="mini" href="404.html">Email us →</a></div>
+      <div class="info"><span class="i-ico"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4 5.2 2 2 0 0 1 6 3z"/></svg></span>
+        <h3>Phone Number</h3><p>+33 1 42 42 00 00<br>Mon–Sat, 10am–8pm</p><a class="mini" href="404.html">Call today →</a></div>
+    </div>
+  </section>
+
+  <section class="section split" id="form">
+    <div>
+      <h2>Send us a message</h2>
+      <p class="center-sub left">Whether it's a question about an order or a request for a beauty
+         consultation, our experts are ready to help.</p>
+      <form class="ct-form" id="contactForm" novalidate>
+        <div class="two">
+          <div class="field"><label for="cname">Full name</label>
+            <input id="cname" data-rule="name" type="text" placeholder="Julianne Moore" maxlength="16">
+            <div class="bubble" data-err="cname" role="alert"></div></div>
+          <div class="field"><label for="cmail">Email address</label>
+            <input id="cmail" data-rule="email" type="email" placeholder="julianne@example.com">
+            <div class="bubble" data-err="cmail" role="alert"></div></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="cphone">Phone</label>
+            <input id="cphone" data-rule="phone" type="tel" placeholder="+33 00 00 00 00" maxlength="10">
+            <div class="bubble" data-err="cphone" role="alert"></div></div>
+          <div class="field"><label for="csub">Subject</label>
+            <select id="csub" data-rule="select"><option>Beauty Consultation</option><option>Order Support</option>
+              <option>Returns &amp; Exchanges</option><option>Press &amp; Partnerships</option></select></div>
+        </div>
+        <div class="field"><label for="cmsg">Message</label>
+          <textarea id="cmsg" data-rule="message" rows="4" placeholder="How can we help you today?"></textarea>
+          <div class="bubble" data-err="cmsg" role="alert"></div></div>
+        <button type="submit" class="btn btn-rose">Send message</button>
+      </form>
+    </div>
+    <figure class="ct-figure">
+      <img src="ct-form.webp" alt="Beauty expert holding a serum">
+      <figcaption><span>Visit our flagship</span><strong>L'Éclat Paris Boutique</strong></figcaption>
+    </figure>
+  </section>
+
+  <section class="section panel">
+    <h2 class="center-title small">The Stackly Experience</h2>
+    <p class="center-sub">Elevating your beauty ritual with premium service and unparalleled attention to detail.</p>
+    <div class="feature-grid three">
+      <div class="feature"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+        <h3>Beauty Consultation</h3><p>One-on-one sessions with our skincare experts to find your perfect match.</p></div>
+      <div class="feature"><svg viewBox="0 0 24 24"><path d="M9 4l1.2 3.3L13.5 8.5 10.2 9.7 9 13 7.8 9.7 4.5 8.5l3.3-1.2L9 4z"/><path d="M16.5 12l.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7.7-1.9z"/></svg>
+        <h3>Recommendations</h3><p>Personalised product edits curated specifically for your skin type and tone.</p></div>
+      <div class="feature"><svg viewBox="0 0 24 24"><path d="M2 7h11v9H2z"/><path d="M13 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+        <h3>Fast Delivery</h3><p>Complimentary premium shipping on all orders over €350, worldwide.</p></div>
+      <div class="feature"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8.5v7M8.5 12h7"/></svg>
+        <h3>Easy Returns</h3><p>Stress-free 30-day returns for a seamless shopping experience.</p></div>
+      <div class="feature"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.2-3 7.4-7 9-4-1.6-7-4.8-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>Secure Payments</h3><p>Bank-level encryption protecting every transaction you make.</p></div>
+      <div class="feature"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 13h3v5H5.5A1.5 1.5 0 0 1 4 16.5V13z"/><path d="M20 13h-3v5h1.5A1.5 1.5 0 0 0 20 16.5V13z"/></svg>
+        <h3>24-7 Support</h3><p>Our digital concierge is available around the clock for your needs.</p></div>
+    </div>
+  </section>
+
+  <section class="section split heritage">
+    <figure class="ct-figure yellow"><img src="ct-paris.webp" alt="Model holding a cream jar"></figure>
+    <div>
+      <p class="eyebrow">Our Heritage</p>
+      <h2>Born in the<br><em>Heart of Paris</em></h2>
+      <p class="quote-lede">"In a small atelier off Place Vendôme, Stackly was born from a singular vision:
+         that true beauty is a slow, conscious ritual, not a rushed routine."</p>
+      <p>Our commitment to 'conscious luxury' means every elixir is ethically sourced, every texture
+         refined through Parisian artistry, and every bottle a testament to sustainable elegance. We
+         don't just curate products; we preserve the radiance of the human spirit.</p>
+      <a class="mini rule-link" href="404.html">Read the full story →</a>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <h2 class="center-title small">Signature Collections</h2>
+    <p class="center-sub">Explore our curated edits for a complete beauty transformation.</p>
+    <div class="col-grid">
+      <a class="col-card" href="404.html"><img src="ct-col1.webp" alt="Skincare collection">
+        </a>
+      <a class="col-card" href="404.html"><img src="ct-col2.webp" alt="Fragrance collection">
+        </a>
+      <a class="col-card" href="404.html"><img src="ct-col3.webp" alt="Makeup collection">
+        </a>
+    </div>
+  </section>
+
+  <section class="section quote-section">
+    <span class="quote-mark">”</span>
+    <blockquote id="quoteBody">
+      <p>"Stackly's approach to beauty is exactly what the industry needed. It's sophisticated,
+         transparent, and undeniably effective. My skin has never felt more nurtured."</p>
+      <cite><strong>Elena Vance</strong><em>Beauty Editor, L'Officiel Paris</em></cite>
+    </blockquote>
+    <div class="quote-nav">
+      <button id="qPrev" aria-label="Previous quote">‹</button>
+      <button id="qNext" aria-label="Next quote">›</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="center-title small">Frequently Asked Questions</h2>
+    <div class="faq">
+      <details><summary>How do I track my order?</summary>
+        <p>Every dispatch email includes a tracking link. You can also open your account, go to Orders,
+           and select the order to see live carrier updates.</p></details>
+      <details><summary>Are your products cruelty-free?</summary>
+        <p>Yes. Every brand we stock is certified cruelty-free, and we never work with suppliers who
+           commission animal testing in any market.</p></details>
+      <details><summary>Do you offer gift wrapping?</summary>
+        <p>Complimentary wrapping is available at checkout, including a handwritten card and our
+           signature ribbon on every box.</p></details>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="row-head">
+      <div><h2>@StacklyBeauty</h2><p class="sub">Follow our journey on Instagram for daily inspiration.</p></div>
+      <a class="view-all" href="404.html">Follow us</a>
+    </div>
+    <div class="ig-grid">
+      <a href="404.html"><img src="ct-ig1.webp" alt="Pink peony"></a>
+      <a href="404.html"><img src="ct-ig2.webp" alt="Skincare shelf"></a>
+      <a href="404.html"><img src="ct-ig3.webp" alt="Woman in a boutique"></a>
+      <a href="404.html"><img src="ct-ig4.webp" alt="Boutique interior"></a>
+      <a href="404.html"><img src="ct-ig5.webp" alt="Magazines and jewellery"></a>
+      <a href="404.html"><img src="ct-ig6.webp" alt="Serum bottles and flowers"></a>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="map-grid">
+      <img class="map-img" src="ct-map.webp" alt="Map showing our Paris boutique">
+      <div class="map-card">
+        <img src="ct-promo.webp" alt="Model with beauty products">
+        <div class="map-copy">
+          <p class="eyebrow-light">Experience</p>
+          <h2>Parisian Radiance</h2>
+          <p>Experience our full collection in person at the heart of the luxury fashion district.</p>
+          <a href="404.html" class="btn btn-white">Book private session</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <a class="foot-brand-link brand" href="index.html"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+      <p>Defining the future of luxury beauty and fashion through curated experiences and editorial excellence since 2024.</p>
+      <div class="socials">
+        <a href="404.html" aria-label="Website">◍</a>
+        <a href="404.html" aria-label="Instagram">◎</a>
+        <a href="404.html" aria-label="Email">✉</a>
+      </div>
+    </div>
+    <div class="foot-col"><h4>Company</h4>
+      <a href="404.html">Our Story</a><a href="404.html">Sustainability</a><a href="404.html">Careers</a><a href="404.html">Boutiques</a></div>
+    <div class="foot-col"><h4>Customer Support</h4>
+      <a href="404.html">Shipping &amp; Returns</a><a href="404.html">Size Guide</a><a href="404.html">Gift Cards</a><a href="404.html">Contact Us</a></div>
+    <div class="foot-col"><h4>Policies</h4>
+      <a href="404.html">Privacy Policy</a><a href="404.html">Terms of Service</a><a href="404.html">Cookie Policy</a></div>
+    <div class="foot-col"><h4>Newsletter</h4>
+      <p class="small">Get the latest trends delivered to your inbox.</p>
+      <a class="underline" href="404.html">Sign up</a></div>
+  </div>
+  <p class="copyright">© 2024 Stackly Beauty&amp;Fashion. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

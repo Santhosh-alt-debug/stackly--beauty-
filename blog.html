@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog — Stackly Beauty&amp;Fashion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="splash" class="splash" hidden>
+  <div class="splash-inner">
+    <div class="splash-mark"></div>
+    <p class="splash-word">Initializing Stackly</p>
+    <div class="splash-bar"><span></span></div>
+  </div>
+</div>
+</div>
+<!-- HEADER -->
+<header class="site-header">
+  <div class="head-inner">
+    <a href="index.html" class="brand" id="brandLink"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-nav>Home</a>
+      <a href="shop.html" data-nav>Shop</a>
+      <a href="beauty.html" data-nav>Beauty</a>
+      <a href="fashion.html" data-nav>Fashion</a>
+      <a href="offers.html" data-nav>Offers</a>
+      <a href="blog.html" data-nav>Blog</a>
+      <a href="about.html" data-nav>About</a>
+      <a href="contact.html" data-nav>Contact</a>
+    </nav>
+    <div class="head-icons">
+      <a href="404.html" aria-label="Search" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      </a>
+      <a href="signin.html" aria-label="Account" class="ico">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+      </a>
+      <a href="404.html" aria-label="Wishlist" class="ico">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7 3C19 15.4 12 20 12 20z"/></svg>
+      </a>
+      <a href="404.html" aria-label="Cart" class="ico cart">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge">2</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="bl-hero">
+    <img src="bl-hero.webp" alt="Makeup artist holding brushes">
+    <div class="bl-hero-copy">
+      <h1>Beauty, Fashion &amp;<br>Lifestyle</h1>
+      <p>Curating the world's most exquisite aesthetic experiences. From high-fashion runways to
+         skincare rituals, discover the art of refined living.</p>
+      <div class="hero-actions">
+        <a href="404.html" class="btn btn-dark">Explore collection</a>
+        <a href="404.html" class="btn btn-white">Read editorial</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bl-top">
+    <article class="bl-feature">
+      <img src="bl-feat.webp" alt="Street style in Paris">
+      <div class="bf-body">
+        <span class="tag">Parisian Style</span>
+        <h2>Street Chic: The Parisian Autumn Uniform</h2>
+        <p>Discover why the oversized trench remains the cornerstone of European luxury. Our editors
+           break down the three essential pieces for a timeless street style look that transitions
+           from brunch to the boardroom.</p>
+        <a class="ul-link dark" href="404.html">Read more →</a>
+      </div>
+    </article>
+    <aside class="bl-side">
+      <div class="side-card">
+        <h3>Popular This Week</h3>
+        <a class="pop" href="404.html"><img src="bl-pop1.webp" alt="">
+          <span><strong>The 10-Step Glow Guide</strong><em>42k views • Skincare</em></span></a>
+        <a class="pop" href="404.html"><img src="bl-pop2.webp" alt="">
+          <span><strong>Investment Timepieces for Her</strong><em>28k views • Watches</em></span></a>
+        <a class="pop" href="404.html"><img src="bl-pop3.webp" alt="">
+          <span><strong>How to Style Silk Scarves</strong><em>19k views • Accessories</em></span></a>
+      </div>
+      <div class="side-card">
+        <h2 class="side-title">Newsletter</h2>
+        <p class="small-muted">Join the Beauty Club for exclusive access to editorials and first looks.</p>
+        <form class="side-form" id="newsForm" novalidate>
+          <div class="field">
+            <input type="email" id="email" data-rule="email" placeholder="Your email address" autocomplete="email">
+            <div class="bubble" id="emailErr" role="alert"></div>
+          </div>
+          <button type="submit" class="btn btn-dark wide">Subscribe</button>
+        </form>
+      </div>
+    </aside>
+  </section>
+
+  <section class="section" id="trending">
+    <h2 class="rule-title">Trending Now</h2>
+    <div class="tr-grid">
+      <a class="tr" href="404.html"><img src="bl-t1.webp" alt="Glow serum"><h3>The Glow Protocol</h3><p>Skincare Secrets</p></a>
+      <a class="tr" href="404.html"><img src="bl-t2.webp" alt="Eyeshadow palette"><h3>Artistic Palettes</h3><p>Makeup Trends</p></a>
+      <a class="tr" href="404.html"><img src="bl-t3.webp" alt="Tailored coat"><h3>Tailored Silhouettes</h3><p>Fashion Editorial</p></a>
+      <a class="tr" href="404.html"><img src="bl-t4.webp" alt="Pink handbag"><h3>Investment Pieces</h3><p>Handbags</p></a>
+      <a class="tr" href="404.html"><img src="bl-t5.webp" alt="Footwear selection"><h3>Elevated Footwear</h3><p>Shoes</p></a>
+      <a class="tr" href="404.html"><img src="bl-t6.webp" alt="Bridal jewellery"><h3>Timeless Sparkle</h3><p>Jewelry</p></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="center-title small">Summer Editorial: The Lookbook</h2>
+    <div class="lb-grid">
+      <a class="lb a" href="404.html"><img src="bl-lb1.webp" alt="Street style Paris"></a>
+      <a class="lb b" href="404.html"><img src="bl-lb2.webp" alt="Summer escape"></a>
+      <a class="lb c" href="404.html"><img src="bl-lb3.webp" alt="Gold watch"></a>
+      <a class="lb d" href="404.html"><img src="bl-lb4.webp" alt="Couture gown by the sea">
+        </a>
+      <a class="lb e" href="404.html"><img src="bl-lb5.webp" alt="Tokyo street style"></a>
+      <a class="lb f" href="404.html"><img src="bl-lb6.webp" alt="Natural palette dresses"></a>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <h2 class="center-title serif-lg">Routine Guides</h2>
+    <p class="center-sub">Master the art of self-care with our expert-designed regimens tailored for
+       every skin type and occasion.</p>
+    <div class="guide-grid">
+      <div class="guide"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></svg>
+        <h3>Morning Glow</h3><p>Wake up your complexion with vital nutrients and protection.</p>
+        <a class="ul-link dark" href="404.html">Explore routine</a></div>
+      <div class="guide"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <h3>Night Recovery</h3><p>Repair and rejuvenate while you sleep with rich botanicals.</p>
+        <a class="ul-link dark" href="404.html">Explore routine</a></div>
+      <div class="guide"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>
+        <h3>Sun Protection</h3><p>Modern formulas that protect without compromising your look.</p>
+        <a class="ul-link dark" href="404.html">Explore routine</a></div>
+      <div class="guide"><svg viewBox="0 0 24 24"><path d="M12 20V11"/><path d="M12 11c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 13c0-3-2.4-4.6-5.6-4.6C6.4 11.4 8.8 13 12 13z"/></svg>
+        <h3>Weekend Spa</h3><p>Deep detoxification and hydration for total skin reset.</p>
+        <a class="ul-link dark" href="404.html">Explore routine</a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="master">
+      <div>
+        <span class="tag grey">Masterclass</span>
+        <h2>Luxury Makeup Mastery</h2>
+        <p>Join celebrity makeup artist Elara Vance as she reveals the techniques behind the world's
+           most iconic red carpet looks. Exclusive video lessons for Beauty Club members.</p>
+        <a href="404.html" class="btn btn-dark">Watch the series</a>
+      </div>
+      <a class="master-vid" href="404.html">
+        <img src="bl-master.webp" alt="Makeup masterclass">
+        <span class="play">▶</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="row-head">
+      <div><h2>#StacklyStyle</h2><p class="sub">Follow us for your daily dose of luxury inspiration.</p></div>
+      <a class="view-all" href="404.html">Follow on Instagram</a>
+    </div>
+    <div class="ig-grid twelve">
+      <a href="404.html"><img src="bl-ig1.webp" alt="Instagram post 1"></a>
+      <a href="404.html"><img src="bl-ig2.webp" alt="Instagram post 2"></a>
+      <a href="404.html"><img src="bl-ig3.webp" alt="Instagram post 3"></a>
+      <a href="404.html"><img src="bl-ig4.webp" alt="Instagram post 4"></a>
+      <a href="404.html"><img src="bl-ig5.webp" alt="Instagram post 5"></a>
+      <a href="404.html"><img src="bl-ig6.webp" alt="Instagram post 6"></a>
+      <a href="404.html"><img src="bl-ig7.webp" alt="Instagram post 7"></a>
+      <a href="404.html"><img src="bl-ig8.webp" alt="Instagram post 8"></a>
+      <a href="404.html"><img src="bl-ig9.webp" alt="Instagram post 9"></a>
+      <a href="404.html"><img src="bl-ig10.webp" alt="Instagram post 10"></a>
+      <a href="404.html"><img src="bl-ig11.webp" alt="Instagram post 11"></a>
+      <a href="404.html"><img src="bl-ig12.webp" alt="Instagram post 12"></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="center-title serif-lg">Concierge &amp; FAQ</h2>
+    <div class="faq">
+      <details open><summary>How can I join the Stackly Beauty Club?</summary>
+        <p>Membership is by application or invitation only for our most loyal readers. You can apply
+           through our Newsletter portal by selecting the 'Elite Access' option. Benefits include early
+           access to limited collections, private tutorial workshops, and personalized skincare
+           consultations.</p></details>
+      <details><summary>What is your return policy on luxury items?</summary>
+        <p>Luxury and fine jewellery pieces carry a 30-day return window, provided the item is unworn
+           and returned with its certificate and original packaging.</p></details>
+      <details><summary>Do you offer international shipping?</summary>
+        <p>Yes. We ship to over 60 countries with tracked, insured delivery. Duties are calculated at
+           checkout so there is nothing to pay on arrival.</p></details>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <a class="foot-brand-link brand" href="index.html"><img class="brand-logo" src="logo-figma.webp" alt="Stackly Beauty and Fashion"></a>
+      <p>Defining the future of luxury beauty and fashion through curated experiences and editorial excellence since 2024.</p>
+      <div class="socials">
+        <a href="404.html" aria-label="Website">◍</a>
+        <a href="404.html" aria-label="Instagram">◎</a>
+        <a href="404.html" aria-label="Email">✉</a>
+      </div>
+    </div>
+    <div class="foot-col"><h4>Company</h4>
+      <a href="404.html">Our Story</a><a href="404.html">Sustainability</a><a href="404.html">Careers</a><a href="404.html">Boutiques</a></div>
+    <div class="foot-col"><h4>Customer Support</h4>
+      <a href="404.html">Shipping &amp; Returns</a><a href="404.html">Size Guide</a><a href="404.html">Gift Cards</a><a href="404.html">Contact Us</a></div>
+    <div class="foot-col"><h4>Policies</h4>
+      <a href="404.html">Privacy Policy</a><a href="404.html">Terms of Service</a><a href="404.html">Cookie Policy</a></div>
+    <div class="foot-col"><h4>Newsletter</h4>
+      <p class="small">Get the latest trends delivered to your inbox.</p>
+      <a class="underline" href="404.html">Sign up</a></div>
+  </div>
+  <p class="copyright">© 2024 Stackly Beauty&amp;Fashion. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
